@@ -1,0 +1,31 @@
+{
+    "Speed": {
+        "Walk": 0,
+        "Climb": 0, 
+        "Swim": 0,
+        "Fly": 0, 
+        "Burrow": 0
+    },
+    "Vision": {
+        "Dark": 0, 
+        "Blind": 0, 
+        "Tremor": 0, 
+        "True": 0
+    },
+    "Prof": {
+	    "Skill": [], 
+        "Weapon": [], 
+        "Armor": [], 
+        "Tool": [], 
+        "Lang": []
+    },
+    "Combat": {"Initiative": 0, "HP": 0, "HD": 0},
+    "Features": [
+        {
+            "Name": "Speak with Small Beasts",
+            "Level": 1,
+            "Tag": "Passive",
+            "Desc": ["Through sounds and gestures, you can communicate simple ideas with Small or smaller beasts."]
+        }
+    ]
+}

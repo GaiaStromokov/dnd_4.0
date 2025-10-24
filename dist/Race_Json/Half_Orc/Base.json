@@ -1,0 +1,38 @@
+{
+    "Speed": {
+        "Walk": 30,
+        "Climb": 0, 
+        "Swim": 0,
+        "Fly": 0, 
+        "Burrow": 0
+    },
+    "Vision": {
+        "Dark": 60, 
+        "Blind": 0, 
+        "Tremor": 0, 
+        "True": 0
+    },
+    "Prof": {
+	    "Skill": ["Intimidation"], 
+        "Weapon": [], 
+        "Armor": [], 
+        "Tool": [], 
+        "Lang": ["Common", "Orc"]
+    },
+    "Combat": {"Initiative": 0, "HP": 0, "HD": 0},
+    "Features": [
+        {
+            "Name": "Relentless Endurance",
+            "Level": 1,
+            "Tag": "Use",
+            "Use": 1,
+            "Desc": ["When you are reduced to 0 hit points but not killed outright, you can drop to 1 hit point instead."]
+        },
+        {
+            "Name": "Savage Attacks",
+            "Level": 1,
+            "Tag": "Passive",
+            "Desc": ["On melee weapon crit, roll weapon's damage dice and add to damage."]
+        }
+    ]
+}

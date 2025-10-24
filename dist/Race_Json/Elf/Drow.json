@@ -1,0 +1,34 @@
+{
+    "Speed": {
+        "Walk": 0,
+        "Climb": 0, 
+        "Swim": 0,
+        "Fly": 0, 
+        "Burrow": 0
+    },
+    "Vision": {
+        "Dark": 60, 
+        "Blind": 0, 
+        "Tremor": 0, 
+        "True": 0
+    },
+    "Prof": {
+	    "Skill": [], 
+        "Weapon": ["Rapier", "Shortsword", "Hand Crossbow"], 
+        "Armor": [], 
+        "Tool": [], 
+        "Lang": []
+    },
+    "Combat": {"Initiative": 0, "HP": 0, "HD": 0},
+    "Features": [
+        {
+            "Name": "Drow Magic",
+            "Level": 1,
+            "Tag": "Spell",
+            "Given": {
+                "1": "Dancing Lights",
+                "3": "Faerie Fire"
+            }
+        }
+    ]
+}

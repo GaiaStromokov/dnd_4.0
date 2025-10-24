@@ -1,0 +1,45 @@
+{
+    "Speed": {
+        "Walk": 0,
+        "Climb": 0, 
+        "Swim": 0,
+        "Fly": 0, 
+        "Burrow": 0
+    },
+    "Vision": {
+        "Dark": 0, 
+        "Blind": 0, 
+        "Tremor": 0, 
+        "True": 0
+    },
+    "Prof": {
+        "Skill": [], 
+        "Weapon": [], 
+        "Armor": [], 
+        "Tool": [], 
+        "Lang": []
+    },
+    "Combat": {"Initiative": 0, "HP": 0, "HD": 0},
+    "Features": [
+        {
+            "Name": "Breath Weapon",
+            "Level": 1,
+            "Tag": "Breath_Weapon",
+            "Color": "Black",
+            "Shape": "Line",
+            "Type": "Acid",
+            "Save": "DEX",
+            "Damage": [0, 2, 2, 2, 2, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 5, 5, 5, 5, 5],
+            "Desc": ["(Action) Exhale destructive energy. Each creature in a 30ft {Shape} must make a DC {SV} {Save} saving throw, taking {Damage}d6 {Type} damage on a failed save, 1/2 on a success."]
+        },
+        {
+            "Name": "Draconic Resistance",
+            "Level": 1,
+            "Tag": "Passive",
+            "Color": "Black",
+            "Desc": ["You have resistance to acid damage."]
+        }
+    ]
+
+}
+

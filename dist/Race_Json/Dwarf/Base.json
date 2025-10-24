@@ -1,0 +1,38 @@
+{
+    "Speed": {
+        "Walk": 30,
+        "Climb": 0, 
+        "Swim": 0,
+        "Fly": 0, 
+        "Burrow": 0
+    },
+    "Vision": {
+        "Dark": 60, 
+        "Blind": 0, 
+        "Tremor": 0, 
+        "True": 0
+    },
+    "Prof": {
+        "Skill": [], 
+        "Weapon": ["Battleaxe", "Handaxe", "Light Hammer", "Warhammer"],
+        "Armor": [], 
+        "Tool": [], 
+        "Lang": ["Common", "Dwarvish"]
+    },
+    "Combat": {"Initiative": 0, "HP": 0, "HD": 0},
+    "Features": [
+        {
+            "Name": "Dwarven Resilience",
+            "Level": 1,
+            "Tag": "Passive",
+            "Desc": ["You have advantage on saving throws against poison, and you have resistance against poison damage."]
+        },
+        {
+            "Name": "Stonecunning",
+            "Level": 1,
+            "Tag": "Passive",
+            "Desc": ["When you make a History check related to the origin of stonework, add 2PB to the roll."]
+
+        }
+    ]
+}

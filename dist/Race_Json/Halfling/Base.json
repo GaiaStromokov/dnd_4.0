@@ -1,0 +1,43 @@
+{
+    "Speed": {
+        "Walk": 25,
+        "Climb": 0, 
+        "Swim": 0,
+        "Fly": 0, 
+        "Burrow": 0
+    },
+    "Vision": {
+        "Dark": 0, 
+        "Blind": 0, 
+        "Tremor": 0, 
+        "True": 0
+    },
+    "Prof": {
+        "Skill": ["Stealth"],
+        "Weapon": [], 
+        "Armor": [], 
+        "Tool": [], 
+        "Lang": ["Common", "Halfling"]
+    },
+    "Combat": {"Initiative": 0, "HP": 0, "HD": 0},
+    "Features": [
+        {
+            "Name": "Lucky",
+            "Level": 1,
+            "Tag": "Passive",
+            "Desc": ["When you roll a 1 for an attack roll, ability check, or saving throw, you can reroll the die and must use the new roll."]
+        },
+        {
+            "Name": "Brave",
+            "Level": 1,
+            "Tag": "Passive",
+            "Desc": ["You have advantage on saving throws against being frightened."]
+        },
+        {
+            "Name": "Halfling Nimbleness",
+            "Level": 1,
+            "Tag": "Passive",
+            "Desc": ["You can move through the space of any creature that is of a size larger than yours."]
+        }
+    ]
+}

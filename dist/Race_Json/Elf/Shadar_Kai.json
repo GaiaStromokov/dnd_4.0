@@ -1,0 +1,36 @@
+{
+    "Speed": {
+        "Walk": 0,
+        "Climb": 0, 
+        "Swim": 0,
+        "Fly": 0, 
+        "Burrow": 0
+    },
+    "Vision": {
+        "Dark": 0, 
+        "Blind": 0, 
+        "Tremor": 0, 
+        "True": 0
+    },
+    "Prof": {
+	    "Skill": [], 
+        "Weapon": ["Longsword", "Shortsword", "Shortbow", "Longbow"],
+        "Armor": [], 
+        "Tool": [], 
+        "Lang": []
+    },
+    "Combat": {"Initiative": 0, "HP": 0, "HD": 0},
+    "Features": [
+        {
+            "Name": "Blessing of the Raven Queen",
+            "Level": 1,
+            "Tag": "Use",
+            "Use": "PB",
+            "lDesc": {
+                "1": ["(Bonus Action) Teleport up to 30 ft to an unoccupied space you can see."],
+                "3": ["(Bonus Action) Teleport up to 30 ft to an unoccupied space you can see. Immediately after you use it, you gain resistance to all damage until the start of your next turn."]
+            }
+        }
+    ]
+}
+

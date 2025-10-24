@@ -1,0 +1,38 @@
+{
+    "Speed": {
+        "Walk": 30,
+        "Climb": 0, 
+        "Swim": 0,
+        "Fly": 0, 
+        "Burrow": 0
+    },
+    "Vision": {
+        "Dark": 60, 
+        "Blind": 0, 
+        "Tremor": 0, 
+        "True": 0
+    },
+    "Prof": {
+        "Skill": ["Perception"], 
+        "Weapon": [], 
+        "Armor": [], 
+        "Tool": [], 
+        "Lang": ["Common", "Elvish"]
+    },
+    "Combat": {"Initiative": 0, "HP": 0, "HD": 0},
+    "Features": [
+        {
+            "Name": "Fey Ancestry",
+            "Level": 1,
+            "Tag": "Passive",
+            "Desc": ["You have advantage on saving throws against being charmed, and magic can't put you to sleep."]
+        },
+        {
+            "Name": "Trance",
+            "Level": 1,
+            "Tag": "Passive",
+            "Desc": ["You don't need to sleep. Instead, you meditate deeply, remaining semiconscious, for 4 hours a day."]
+        }
+        
+    ]
+}

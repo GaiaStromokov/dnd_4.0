@@ -1,0 +1,35 @@
+{
+    "Speed": {
+        "Walk": 30,
+        "Climb": 0, 
+        "Swim": 0,
+        "Fly": 0, 
+        "Burrow": 0
+    },
+    "Vision": {
+        "Dark": 60, 
+        "Blind": 0, 
+        "Tremor": 0, 
+        "True": 0
+    },
+    "Prof": {
+	    "Skill": [], 
+        "Weapon": [], 
+        "Armor": [], 
+        "Tool": [], 
+        "Lang": ["Common", "Infernal"]
+    },
+    "Combat": {"Initiative": 0, "HP": 0, "HD": 0},
+    "Features": [
+        {
+            "Name": "Legacy of Minauros",
+            "Level": 1,
+            "Tag": "Spell",
+            "Given": {
+                "1": "Mage Hand",
+                "3": "Tensers Floating Disk",
+                "5": "Arcane Lock"
+            }
+        }
+    ]
+}

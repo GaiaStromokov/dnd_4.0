@@ -1,0 +1,44 @@
+{
+    "Speed": {
+        "Walk": 0,
+        "Climb": 0, 
+        "Swim": 0,
+        "Fly": 0, 
+        "Burrow": 0
+    },
+    "Vision": {
+        "Dark": 0, 
+        "Blind": 0, 
+        "Tremor": 0, 
+        "True": 0
+    },
+    "Prof": {
+	    "Skill": [], 
+        "Weapon": [], 
+        "Armor": [], 
+        "Tool": ["Tinker"], 
+        "Lang": []
+    },
+    "Combat": {"Initiative": 0, "HP": 0, "HD": 0},
+    "Features": [
+        {
+            "Name": "Artificers Lore",
+            "Level": 1,
+            "Tag": "Passive",
+            "Desc": ["Whenever you make a History check related to magic/alchemy/tech items, add +2PB."]
+        },
+        {
+            "Name": "Tinker",
+            "Level": 1,
+            "Tag": "Select",
+            "Desc": ["Using tinker's tools, you can spend 1 hour and 10 gp worth of materials to construct a Tiny clockwork device (AC 5, 1 hp). The device ceases to function after 24 hours unless repaired, or when dismantled. You can have up to three devices active at a time."],
+            "Choices": 1,
+            "Options": ["Clockwork Toy", "Fire Starter", "Music Box"],
+            "Multi_Desc": {
+                "Clockwork Toy": "A toy that moves 5 feet each turn in a random direction and makes noises as appropriate to its creature type.",
+                "Fire Starter": "Produces a miniature flame that can light a candle, torch, or campfire. Using the device requires your action.",
+                "Music Box": "Plays a single song at a moderate volume. Stops when the song ends or the box is closed."
+            }
+        }
+    ]
+}

@@ -1,0 +1,41 @@
+{
+    "Speed": {
+        "Walk": 0,
+        "Climb": 0, 
+        "Swim": 0,
+        "Fly": 0, 
+        "Burrow": 0
+    },
+    "Vision": {
+        "Dark": 0, 
+        "Blind": 0, 
+        "Tremor": 0, 
+        "True": 0
+    },
+    "Prof": {
+	    "Skill": ["Perception"], 
+        "Weapon": [], 
+        "Armor": [], 
+        "Tool": [], 
+        "Lang": ["Common"]
+    },
+    "Combat": {
+        "Initiative": "PB"
+    },
+    "Features": [
+        {
+            "Name": "Lucky Footwork",
+            "Level": 1,
+            "Tag": "Passive",
+            "Desc": ["(Reaction) On a failed Dex save, use Reaction to roll a d4 and add it to the save"]
+        },
+        {
+            "Name": "Rabbit Hop",
+            "Level": 1,
+            "Tag": "Use",
+            "Use": "PB",
+            "Desc": ["(Bonus) Jump 5PB feet without provoking AOO"]
+        }
+    ]
+}
+
